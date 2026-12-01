@@ -1,0 +1,33 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Times New Roman, sans-serif;
+    padding: 30px 16px;
+    text-align: center;
+}
+
+h1 {
+    color: rgba(0, 9, 128, 0.474);
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.mensaje {
+    color: #ef0606;
+    margin-bottom: 20px;
+}
+
+.rectangulo {
+    background-color: rgb(5, 176, 182);
+    color: rgb(0, 0, 0);
+    width: 260px;
+    margin: 20px auto 0;
+    padding: 10px;
+    text-align: center;
+    border: 3px solid rgba(228, 236, 6, 0.392);
+    border-radius: 5px;
+}
